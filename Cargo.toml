@@ -3,6 +3,7 @@ name = "body"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.85"
+authors = ["Ilker Arabacı <iadeveloper@hotmail.com>"]
 license = "MIT OR Apache-2.0"
 description = "Policy-managed body lifecycle primitives for Rust systems."
 readme = "README.md"
