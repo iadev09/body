@@ -1,0 +1,14 @@
+[package]
+name = "body"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT OR Apache-2.0"
+description = "Policy-managed body lifecycle primitives for Rust systems."
+readme = "README.md"
+repository = "https://github.com/iadev09/body"
+documentation = "https://docs.rs/body"
+keywords = ["body", "payload", "stream", "http", "policy"]
+categories = ["asynchronous", "network-programming", "web-programming"]
+
+[dependencies]
